@@ -1,0 +1,10 @@
+flowchart LR
+    main_py["main.py\n(python)"]
+    app_js["app.js\n(javascript)"]
+  subgraph utils["utils"]
+    utils_helpers_py["helpers.py\n(python)"]
+  end
+  subgraph models["models"]
+    models_user_py["user.py\n(python)"]
+    models_database_py["database.py\n(python)"]
+  end

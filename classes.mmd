@@ -1,0 +1,18 @@
+classDiagram
+  class Application {
+  }
+  class User {
+    +__init__()
+    +get_name()
+    +set_name()
+  }
+  class AdminUser {
+    +__init__()
+    +get_permissions()
+  }
+  User <|-- AdminUser
+  class Database {
+    +__init__()
+    +connect()
+    +execute_query()
+  }

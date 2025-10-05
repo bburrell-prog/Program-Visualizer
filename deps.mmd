@@ -1,0 +1,41 @@
+flowchart LR
+  main_py --> ext_os
+  main_py --> ext_sys
+  main_py --> ext_utils
+  main_py --> ext_models
+  main_py --> ext_models
+  app_js --> ext_
+  app_js --> ext_
+  utils_helpers_py --> ext_re
+  utils_helpers_py --> ext_json
+  models_database_py --> ext_sqlite3
+  models_database_py --> ext_utils
+  main_py["main"]
+  app_js["app"]
+  utils_helpers_py["helpers"]
+  models_user_py["user"]
+  models_database_py["database"]
+  ext_[""]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_ external
+  ext_os["os"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_os external
+  ext_re["re"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_re external
+  ext_utils["utils"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_utils external
+  ext_sys["sys"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_sys external
+  ext_models["models"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_models external
+  ext_json["json"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_json external
+  ext_sqlite3["sqlite3"]
+  classDef external fill:#f9f,stroke:#333,stroke-width:2px
+  class ext_sqlite3 external
